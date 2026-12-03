@@ -1,0 +1,29 @@
+<svg width="1200" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003D33"/>
+      <stop offset="50%" stop-color="#00796B"/>
+      <stop offset="100%" stop-color="#00BFA6"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="120" x2="1200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00BFA6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="200" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="200" rx="16" fill="url(#dots)"/>
+
+  <path d="M0 140 C260 95, 480 185, 760 140 C980 105, 1110 155, 1200 130 L1200 200 L0 200 Z" fill="url(#waveGrad)"/>
+  <path d="M0 165 C300 130, 620 205, 920 155 C1060 132, 1140 160, 1200 150 L1200 200 L0 200 Z" fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <text x="600" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1">
+    Dang Thanh Vu
+  </text>
+  <text x="600" y="128" text-anchor="middle" fill="#E0F2F1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0.6">
+    Mobile &amp; Full-Stack Developer  •  VKU Software Engineering  •  Da Nang, Vietnam
+  </text>
+</svg>

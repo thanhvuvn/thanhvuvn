@@ -1,7 +1,7 @@
 <!-- ================= HERO BANNER ================= -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004D40,50:00897B,100:00BFA6&height=170&section=header&text=Dang%20Thanh%20Vu&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Mobile%20%26%20Full-Stack%20Developer%20%7C%20VKU%20Software%20Engineering&descSize=16&descAlignY=62&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="./assets/header.svg" alt="Dang Thanh Vu — Mobile & Full-Stack Developer" />
 
   <br/>
 
@@ -131,16 +131,16 @@ principles:
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=thanhvuvn&show_icons=true&theme=tokyonight&title_color=00BFA6&icon_color=00BFA6&bg_color=0D1117&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanhvuvn&layout=compact&theme=tokyonight&title_color=00BFA6&bg_color=0D1117&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&theme=tokyonight" alt="GitHub Profile Details" />
+
+  <br/><br/>
+
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&theme=tokyonight" alt="Top Languages" />
 
   <br/><br/>
 
   <img width="68%" src="https://streak-stats.demolab.com?user=thanhvuvn&theme=tokyonight&background=0D1117&ring=00BFA6&fire=00BFA6&currStreakLabel=00BFA6&hide_border=true" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=thanhvuvn&bg_color=0D1117&color=00BFA6&line=00897B&point=FFFFFF&area=true&area_color=00BFA6&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 ---
@@ -160,5 +160,5 @@ principles:
 
   <br/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:004D40,50:00897B,100:00BFA6&height=100&section=footer" alt="Footer Banner" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer Banner" />
 </div>
