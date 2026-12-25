@@ -6,6 +6,13 @@
   <img src="./assets/typing.svg" width="600" alt="Building apps with React Native and Expo, Supabase and Flutter" />
 </p>
 
+<p align="center">
+  <img width="380" src="./assets/mobile.svg" alt="Mobile — React Native, Expo, Flutter, Dart" />
+  <img width="380" src="./assets/web.svg" alt="Web — TypeScript, React, Tailwind CSS, Vite" /><br />
+  <img width="380" src="./assets/backend.svg" alt="Backend — Node.js, Express, Supabase, PostgreSQL" />
+  <img width="380" src="./assets/workflow.svg" alt="Workflow — Figma, Git, Docker, GitHub Actions" />
+</p>
+
 I’m **Thanh Vũ**, a software engineering student at [VKU](https://vku.udn.vn/) in Da Nang, Vietnam. I build mobile apps with React Native and Expo, and the services behind them with TypeScript and Supabase.
 
 I’m especially interested in how apps handle everyday interruptions, like a dropped connection during checkout or a last-minute change to an appointment.
@@ -23,15 +30,6 @@ A clinic app that connects patients, receptionists, doctors and administrators. 
 | [Travel](https://github.com/thanhvuvn/Travel) | Browse destinations and plan a trip. | React, TypeScript |
 | [AdminShop](https://github.com/thanhvuvn/adminshop) | Manage products and track orders from a store dashboard. | JavaScript |
 | [Flutter Labs](https://github.com/thanhvuvn/danentang_9lab) | Explore navigation, layouts and state management through nine hands-on labs. | Flutter, Dart |
-
-## Tools I use
-
-<p align="center">
-  <img width="380" src="./assets/mobile.svg" alt="Mobile — React Native, Expo, Flutter, Dart" />
-  <img width="380" src="./assets/web.svg" alt="Web — TypeScript, React, Tailwind CSS, Vite" /><br />
-  <img width="380" src="./assets/backend.svg" alt="Backend — Node.js, Express, Supabase, PostgreSQL" />
-  <img width="380" src="./assets/workflow.svg" alt="Workflow — Figma, Git, Docker, GitHub Actions" />
-</p>
 
 <details>
   <summary>GitHub activity</summary>
