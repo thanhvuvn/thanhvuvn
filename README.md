@@ -33,12 +33,12 @@
 ## GitHub activity 📊
 
 <p align="center">
-  <a href="https://github.com/thanhvuvn#js-contribution-activity"><img width="768" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=default" alt="Thanh Vũ's GitHub contributions over the past year" /></a>
+  <a href="https://github.com/thanhvuvn#js-contribution-activity"><img width="768" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=vue" alt="Thanh Vũ's GitHub contributions over the past year" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/thanhvuvn?tab=overview"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&amp;theme=default" alt="Commits, pull requests and other GitHub statistics" /></a>
-  <a href="https://github.com/thanhvuvn?tab=repositories"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&amp;theme=default" alt="Most-used languages by repository count" /></a>
+  <a href="https://github.com/thanhvuvn?tab=overview"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&amp;theme=buefy" alt="Commits, pull requests and other GitHub statistics" /></a>
+  <a href="https://github.com/thanhvuvn?tab=repositories"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&amp;theme=buefy" alt="Most-used languages by repository count" /></a>
 </p>
 
 ## Get in touch 💌
