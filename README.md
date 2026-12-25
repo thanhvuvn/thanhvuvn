@@ -26,11 +26,16 @@ I’m especially interested in how apps handle everyday interruptions, like a dr
   <a href="https://github.com/thanhvuvn/danentang_9lab"><img width="380" src="./assets/projects/danentang_9lab.svg" alt="Flutter Labs — Nine Flutter exercises, including a quiz, a BMI calculator and an interactive story. Flutter, Dart" /></a>
 </p>
 
-<details>
-  <summary>GitHub activity</summary>
-  <br />
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=tokyonight" alt="Contribution history for thanhvuvn" />
-</details>
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/thanhvuvn#js-contribution-activity"><img width="768" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=tokyonight" alt="Thanh Vũ's GitHub contributions over the past year" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/thanhvuvn?tab=overview"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&amp;theme=tokyonight" alt="Commits, pull requests and other GitHub statistics" /></a>
+  <a href="https://github.com/thanhvuvn?tab=repositories"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&amp;theme=tokyonight" alt="Most-used languages by repository count" /></a>
+</p>
 
 ## Get in touch
 
