@@ -2,11 +2,11 @@
   <title>Vivu AI</title>
   <desc>Plan a trip through Da Nang and Hoi An, explore maps and identify local dishes. TypeScript   /   React Native   /   Gemini</desc>
   <defs>
-    <linearGradient id="sky"><stop offset=".41" stop-color="#102c42"/><stop offset="1" stop-color="#286375"/></linearGradient>
-    <linearGradient id="fade"><stop stop-color="#102c42"/><stop offset="1" stop-color="#102c42" stop-opacity="0"/></linearGradient>
+    <linearGradient id="sky"><stop offset=".41" stop-color="#e3f3ff"/><stop offset="1" stop-color="#91d8ef"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#e3f3ff"/><stop offset="1" stop-color="#e3f3ff" stop-opacity="0"/></linearGradient>
     <clipPath id="top"><path d="M0 12Q0 0 12 0H368Q380 0 380 12V98H0Z"/></clipPath>
   </defs>
-  <rect width="380" height="196" rx="12" fill="#0d2438"/>
+  <rect width="380" height="196" rx="12" fill="#fcfdff"/>
   <g clip-path="url(#top)">
     <rect width="380" height="98" fill="url(#sky)"/>
 
@@ -15,16 +15,17 @@
 <path d="M180 95l53-32 23 6 21-9 27 11 43-16 33 6v38H180" fill="#135969"/>
 <path d="M174 78h206v21H174" fill="#197986"/>
 <path d="M226 84h76m-25 5h46m12-5h23m-117 10h37" stroke="#fadd9e" opacity=".72"/>
-<path d="M216 66q8-26 44-30t68-12" stroke="#f0fff6" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+<path d="M216 66q8-26 44-30t68-12" stroke="#22728e" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
 <path d="M315 17l38-5-20 27-2-14z" fill="#fff9e8"/><path d="M331 25l22-13-24 17-4 2z" fill="#ffa953"/>
 <path d="M342 76h29l-6 6h-17z" fill="#09253a"/><path d="M355 74V51l-11 23z" fill="#ffd590"/>
     <rect x="155" width="76" height="98" fill="url(#fade)"/>
   </g>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="20" y="31" font-weight="700" font-size="11.5" letter-spacing="1.8" fill="#ffd28b">TRAVEL</text>
-    <text x="19" y="72" font-size="29" font-weight="700" fill="#fff">Vivu AI</text>
-    <text x="20" y="125" font-size="15" fill="#e2edf5">Plan a trip through Da Nang and Hoi An,<tspan x="20" dy="21">explore maps and identify local dishes.</tspan></text>
-    <text x="20" y="177" font-weight="600" font-size="12.5" fill="#ffd28b">TypeScript   /   React Native   /   Gemini</text>
+    <text x="20" y="31" font-weight="700" font-size="11.5" letter-spacing="1.8" fill="#185b89">TRAVEL</text>
+    <text x="19" y="72" font-size="29" font-weight="700" fill="#143555">Vivu AI</text>
+    <text x="20" y="125" font-size="15" fill="#304862">Plan a trip through Da Nang and Hoi An,<tspan x="20" dy="21">explore maps and identify local dishes.</tspan></text>
+    <text x="20" y="177" font-weight="600" font-size="12.5" fill="#185b89">TypeScript   /   React Native   /   Gemini</text>
   </g>
-  <path d="M343 178l14-14m-11 0h11v11" fill="none" stroke="#ffd28b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M343 178l14-14m-11 0h11v11" fill="none" stroke="#185b89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x=".6" y=".6" width="378.8" height="194.8" rx="12" fill="none" stroke="#dce5ef"/>
 </svg>

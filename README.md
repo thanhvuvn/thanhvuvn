@@ -21,7 +21,7 @@
 
 <p><img src="./assets/about/focus.svg" width="26" height="26" align="absmiddle" alt="" /> &nbsp; I focus on <strong>offline support</strong> so a dropped connection won't erase your progress.</p>
 
-## Selected projects
+## Selected projects 🚀
 
 <p align="center">
   <a href="https://github.com/thanhvuvn/SmartClinic"><img width="380" src="./assets/projects/smartclinic.svg" alt="SmartClinic — Book visits, pay with VietQR and check in at the clinic with a QR code. React Native, Expo, Supabase" /></a>
@@ -30,18 +30,18 @@
   <a href="https://github.com/thanhvuvn/danentang_9lab"><img width="380" src="./assets/projects/danentang_9lab.svg" alt="Flutter Labs — Nine Flutter exercises, including a quiz, a BMI calculator and an interactive story. Flutter, Dart" /></a>
 </p>
 
-## GitHub activity
+## GitHub activity 📊
 
 <p align="center">
-  <a href="https://github.com/thanhvuvn#js-contribution-activity"><img width="768" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=tokyonight" alt="Thanh Vũ's GitHub contributions over the past year" /></a>
+  <a href="https://github.com/thanhvuvn#js-contribution-activity"><img width="768" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=default" alt="Thanh Vũ's GitHub contributions over the past year" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/thanhvuvn?tab=overview"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&amp;theme=tokyonight" alt="Commits, pull requests and other GitHub statistics" /></a>
-  <a href="https://github.com/thanhvuvn?tab=repositories"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&amp;theme=tokyonight" alt="Most-used languages by repository count" /></a>
+  <a href="https://github.com/thanhvuvn?tab=overview"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&amp;theme=default" alt="Commits, pull requests and other GitHub statistics" /></a>
+  <a href="https://github.com/thanhvuvn?tab=repositories"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&amp;theme=default" alt="Most-used languages by repository count" /></a>
 </p>
 
-## Get in touch
+## Get in touch 💌
 
 <p align="center">Have a mobile app idea or a question about my projects? I'd love to hear from you.</p>
 
