@@ -39,6 +39,11 @@ I’m especially interested in how apps handle everyday interruptions, like a dr
 
 ## Get in touch
 
-Want to talk about mobile development or collaborate on a project? [Email me](mailto:dangthanhvu0103@gmail.com) or [browse all my repositories](https://github.com/thanhvuvn?tab=repositories).
+<p align="center">Have a mobile app idea or a question about my projects? I'd love to hear from you.</p>
+
+<p align="center">
+  <a href="mailto:dangthanhvu0103@gmail.com"><img width="380" src="./assets/contact-email.svg" alt="Email Thanh Vu at dangthanhvu0103@gmail.com" /></a>
+  <a href="https://github.com/thanhvuvn?tab=repositories"><img width="380" src="./assets/contact-github.svg" alt="Browse @thanhvuvn's GitHub repositories" /></a>
+</p>
 
 <img src="./assets/footer.svg" width="100%" alt="" />
