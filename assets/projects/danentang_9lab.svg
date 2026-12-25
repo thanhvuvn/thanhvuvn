@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 204" width="380" height="204">
+  <title>Flutter Labs</title>
+  <desc>Nine Flutter exercises, including a quiz, a BMI calculator and an interactive story. Flutter   /   Dart</desc>
+  <defs>
+    <linearGradient id="sky"><stop offset=".41" stop-color="#102c42"/><stop offset="1" stop-color="#3e4689"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#102c42"/><stop offset="1" stop-color="#102c42" stop-opacity="0"/></linearGradient>
+    <clipPath id="top"><path d="M0 12Q0 0 12 0H368Q380 0 380 12V98H0Z"/></clipPath>
+  </defs>
+  <rect width="380" height="196" rx="12" fill="#0d2438"/>
+  <g clip-path="url(#top)">
+    <rect width="380" height="98" fill="url(#sky)"/>
+
+<g transform="translate(249 17) rotate(-12 28 28)">
+ <rect width="55" height="55" y="5" rx="12" fill="#5676c1"/>
+ <rect width="55" height="55" rx="12" fill="#d7eaff"/>
+ <path d="M14 14h.1M41 14h.1M14 41h.1M41 41h.1M27.5 27.5h.1" stroke="#354f94" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g transform="translate(299 43) rotate(12 21 21)">
+ <rect y="4" width="43" height="43" rx="10" fill="#158dc9"/><rect width="43" height="43" rx="10" fill="#68dcff"/>
+ <path d="M11 32h.1M21.5 21.5h.1M32 11h.1" stroke="#183d7a" stroke-width="7" stroke-linecap="round"/>
+</g>
+<path d="M226 25v12m-6-6h12m125 30v12m-6-6h12m-36-46v8m-4-4h8" stroke="#e1e7ff" stroke-width="2"/>
+    <rect x="155" width="76" height="98" fill="url(#fade)"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="20" y="31" font-weight="700" font-size="11.5" letter-spacing="1.8" fill="#b8c7ff">LEARNING</text>
+    <text x="19" y="72" font-size="29" font-weight="700" fill="#fff">Flutter Labs</text>
+    <text x="20" y="125" font-size="15" fill="#e2edf5">Nine Flutter exercises, including a quiz,<tspan x="20" dy="21">a BMI calculator and an interactive story.</tspan></text>
+    <text x="20" y="177" font-weight="600" font-size="12.5" fill="#b8c7ff">Flutter   /   Dart</text>
+  </g>
+  <path d="M343 178l14-14m-11 0h11v11" fill="none" stroke="#b8c7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

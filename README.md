@@ -19,17 +19,12 @@ I’m especially interested in how apps handle everyday interruptions, like a dr
 
 ## Selected projects
 
-### [SmartClinic](https://github.com/thanhvuvn/SmartClinic)
-
-A clinic app that connects patients, receptionists, doctors and administrators. Patients can book a visit, pay with VietQR and check in with a QR code. Staff can follow the same appointment through to the patient’s lab results.
-
-**React Native** · **Expo** · **TypeScript** · **Supabase** · **PayOS**
-
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [Travel](https://github.com/thanhvuvn/Travel) | Browse destinations and plan a trip. | React, TypeScript |
-| [AdminShop](https://github.com/thanhvuvn/adminshop) | Manage products and track orders from a store dashboard. | JavaScript |
-| [Flutter Labs](https://github.com/thanhvuvn/danentang_9lab) | Explore navigation, layouts and state management through nine hands-on labs. | Flutter, Dart |
+<p align="center">
+  <a href="https://github.com/thanhvuvn/SmartClinic"><img width="380" src="./assets/projects/smartclinic.svg" alt="SmartClinic — Book visits, pay with VietQR and check in at the clinic with a QR code. React Native, Expo, Supabase" /></a>
+  <a href="https://github.com/thanhvuvn/Travel"><img width="380" src="./assets/projects/travel.svg" alt="Vivu AI — Plan a trip through Da Nang and Hoi An, explore maps and identify local dishes. TypeScript, React Native, Gemini" /></a><br />
+  <a href="https://github.com/thanhvuvn/adminshop"><img width="380" src="./assets/projects/adminshop.svg" alt="AdminShop — Update product photos, prices and stock as your catalog changes. JavaScript, Expo, Firebase" /></a>
+  <a href="https://github.com/thanhvuvn/danentang_9lab"><img width="380" src="./assets/projects/danentang_9lab.svg" alt="Flutter Labs — Nine Flutter exercises, including a quiz, a BMI calculator and an interactive story. Flutter, Dart" /></a>
+</p>
 
 <details>
   <summary>GitHub activity</summary>

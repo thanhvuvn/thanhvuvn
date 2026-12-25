@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 204" width="380" height="204">
+  <title>AdminShop</title>
+  <desc>Update product photos, prices and stock as your catalog changes. JavaScript   /   Expo   /   Firebase</desc>
+  <defs>
+    <linearGradient id="sky"><stop offset=".41" stop-color="#102c42"/><stop offset="1" stop-color="#693c47"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#102c42"/><stop offset="1" stop-color="#102c42" stop-opacity="0"/></linearGradient>
+    <clipPath id="top"><path d="M0 12Q0 0 12 0H368Q380 0 380 12V98H0Z"/></clipPath>
+  </defs>
+  <rect width="380" height="196" rx="12" fill="#0d2438"/>
+  <g clip-path="url(#top)">
+    <rect width="380" height="98" fill="url(#sky)"/>
+
+<path d="M208 76h172M227 85h153M251 94h129" stroke="#ffae84" opacity=".3"/>
+<g transform="translate(256 21)">
+ <path d="M0 17L39 0l40 17-40 18z" fill="#ffdeab"/>
+ <path d="M0 17l39 18v39L0 55z" fill="#ffad7d"/>
+ <path d="M39 35l40-18v38L39 74z" fill="#db7059"/>
+ <path d="M15 10l12-5 39 18-12 5z" fill="#fff6d6"/><path d="M54 28l12-5v13l-12 5z" fill="#ffcb8f"/>
+ <path d="M7 37l19 9v9L7 46z" fill="#fff1d9"/>
+</g>
+<path d="M218 49h24m-16 7h16m103 10h23m-23 7h15" stroke="#f6b497" stroke-width="2" stroke-linecap="round"/>
+    <rect x="155" width="76" height="98" fill="url(#fade)"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="20" y="31" font-weight="700" font-size="11.5" letter-spacing="1.8" fill="#ffb19b">RETAIL</text>
+    <text x="19" y="72" font-size="29" font-weight="700" fill="#fff">AdminShop</text>
+    <text x="20" y="125" font-size="15" fill="#e2edf5">Update product photos, prices and stock<tspan x="20" dy="21">as your catalog changes.</tspan></text>
+    <text x="20" y="177" font-weight="600" font-size="12.5" fill="#ffb19b">JavaScript   /   Expo   /   Firebase</text>
+  </g>
+  <path d="M343 178l14-14m-11 0h11v11" fill="none" stroke="#ffb19b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

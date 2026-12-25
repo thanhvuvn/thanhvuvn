@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 204" width="380" height="204">
+  <title>SmartClinic</title>
+  <desc>Book visits, pay with VietQR and check in at the clinic with a QR code. React Native   /   Expo   /   Supabase</desc>
+  <defs>
+    <linearGradient id="sky"><stop offset=".41" stop-color="#102c42"/><stop offset="1" stop-color="#10565e"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#102c42"/><stop offset="1" stop-color="#102c42" stop-opacity="0"/></linearGradient>
+    <clipPath id="top"><path d="M0 12Q0 0 12 0H368Q380 0 380 12V98H0Z"/></clipPath>
+  </defs>
+  <rect width="380" height="196" rx="12" fill="#0d2438"/>
+  <g clip-path="url(#top)">
+    <rect width="380" height="98" fill="url(#sky)"/>
+
+<g transform="translate(266 22) rotate(-9 35 36)">
+ <rect y="5" width="70" height="62" rx="10" fill="#28999e"/>
+ <rect width="70" height="62" rx="10" fill="#d4fff7"/>
+ <path d="M0 18V10Q0 0 10 0H60Q70 0 70 10V18Z" fill="#4addc0"/>
+ <path d="M16-4V6M54-4V6" stroke="#fcfffe" stroke-width="6" stroke-linecap="round"/>
+ <path d="M29 24h12v10h10v12H41v10H29V46H19V34h10z" fill="#108780"/>
+</g>
+<path d="M187 76h32l6-11 7 19 9-42 7 28 6-7h15M338 70h13l5-10 6 10h18" stroke="#6af5d0" stroke-width="2" stroke-linejoin="round" fill="none"/>
+    <rect x="155" width="76" height="98" fill="url(#fade)"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="20" y="31" font-weight="700" font-size="11.5" letter-spacing="1.8" fill="#70ecda">HEALTHCARE</text>
+    <text x="19" y="72" font-size="29" font-weight="700" fill="#fff">SmartClinic</text>
+    <text x="20" y="125" font-size="15" fill="#e2edf5">Book visits, pay with VietQR and check in<tspan x="20" dy="21">at the clinic with a QR code.</tspan></text>
+    <text x="20" y="177" font-weight="600" font-size="12.5" fill="#70ecda">React Native   /   Expo   /   Supabase</text>
+  </g>
+  <path d="M343 178l14-14m-11 0h11v11" fill="none" stroke="#70ecda" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
