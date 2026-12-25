@@ -1,29 +1,49 @@
-<svg width="1200" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
+  <title>Thanh Vũ, mobile and full-stack developer</title>
+  <desc>Dragon Bridge over the Hàn River at sunset in Da Nang, Vietnam.</desc>
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#003D33"/>
-      <stop offset="50%" stop-color="#00796B"/>
-      <stop offset="100%" stop-color="#00BFA6"/>
+    <linearGradient id="sky" x2="1" y2=".23">
+      <stop stop-color="#091c30"/><stop offset=".46" stop-color="#0c3046"/><stop offset="1" stop-color="#198c92"/>
     </linearGradient>
-    <linearGradient id="waveGrad" x1="0" y1="120" x2="1200" y2="200" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00BFA6" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    <radialGradient id="glow">
+      <stop stop-color="#ffd391" stop-opacity=".75"/><stop offset="1" stop-color="#ffbe8a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x2="0" y2="1">
+      <stop stop-color="#0e586c"/><stop offset="1" stop-color="#0a253e"/>
     </linearGradient>
-    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.12"/>
+    <linearGradient id="shade"><stop offset=".68" stop-color="#091c30"/><stop offset="1" stop-color="#091c30" stop-opacity="0"/></linearGradient>
+    <pattern id="windows" width="12" height="11" patternUnits="userSpaceOnUse">
+      <path d="M2 2h4" stroke="#77d4c7" stroke-width="2" opacity=".48"/>
     </pattern>
+    <clipPath id="frame"><rect width="1200" height="310" rx="19"/></clipPath>
+    <path id="city" d="M560 245v-38h38v-13h15v-19h19v23h22v-45h22v40h17v-59h8v-8h4v8h8v54h12v-25h23v21h40v-46h13v-7h9v7h6v42h13v-15h12v-17h15v40h28v-24h19v14h14v-45h14v56h31v-15h27v-36h16v45h27v-17h31v-50h17v-9h7v9h6v57h10v-37h18v25h11v-40h22v-7h9v7h7v124z"/>
   </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v310H0z"/>
+    <circle cx="995" cy="123" r="220" fill="url(#glow)"/>
+    <circle cx="995" cy="123" r="66" fill="#ffe0a2"/>
+    <path d="M518 195l118-71 71 23 98-51 46 14 28-5 89 44 66-30 56-10 71-42 71 38v142H518z" fill="#25818a"/>
+    <path d="M520 183l94-41 77 30 114-42 130 39 57-16 48 5 73-39 87-11v146H520z" fill="#176476"/>
+    <use xlink:href="#city" fill="#103e54"/><use xlink:href="#city" fill="url(#windows)"/>
+    <path d="M1099 208v-77q0-24 17-43 21 40 12 75l-6 45z" fill="#103e54"/>
+    <path d="M1116 91q-13 23-11 58m15-43q-8 14-8 30" stroke="#65b9b7" stroke-width="2"/>
+    <path d="M540 232h660v78H540z" fill="url(#river)"/>
+    <path d="M559 240h180m-70 16h78m26-18h55m8 31h65m68-23h56m26 35h59m-14-38h81m-450 44h69m256 11h42m-29-33h118" stroke="#52c6be" opacity=".5" stroke-width="2"/>
+    <path d="M949 235h92m-117 6h74m-24 10h51m-69 7h43m-13 10h32m-61 11h26m12 8h31" stroke="#ffc68a" opacity=".84" stroke-width="3"/>
+    <path d="M578 208h638v9H578zM718 217h28l-7 22h-14zM864 217h28l-7 25h-14zM1013 217h28l-7 23h-14zM1155 217h28l-7 24h-14z" fill="#081e34"/>
+    <path d="M577 207h640" stroke="#ffd480" stroke-width="3"/>
+    <path d="M660 207v-13m24 13v-11m94 11v-36m24 36v-48m24 48v-41m112 41v-26m22 26v-30m23 30v-22m109 22v-35m22 35v-44" stroke="#ffd99a" stroke-width="2"/>
+    <path d="M565 207q80-49 167 5 71-110 147 0 73-69 148 0 67-83 104-53" stroke="#f99d59" stroke-width="11"/>
+    <path d="M565 203q80-49 167 5 71-110 147 0 73-69 148 0 67-83 104-53" stroke="#ffdf8a" stroke-width="4"/>
+    <path d="M1120 164l-22-24 26 9-3-13 20 13 11 1 5 7 18 4-6 8-18-2 14 9-12 2-14-9-12 1z" fill="#ffc167"/>
+    <circle cx="1144" cy="156" r="2.5" fill="#20344b"/>
+    <path d="M864 63q7-3 13 3 3-8 11-8m-57 23q5-2 10 2 2-6 8-6m232-29q5-2 10 2 2-6 8-6" stroke="#0b4555" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="0" width="754" height="310" fill="url(#shade)"/>
 
-  <rect width="1200" height="200" rx="16" fill="url(#bgGrad)"/>
-  <rect width="1200" height="200" rx="16" fill="url(#dots)"/>
-
-  <path d="M0 140 C260 95, 480 185, 760 140 C980 105, 1110 155, 1200 130 L1200 200 L0 200 Z" fill="url(#waveGrad)"/>
-  <path d="M0 165 C300 130, 620 205, 920 155 C1060 132, 1140 160, 1200 150 L1200 200 L0 200 Z" fill="#FFFFFF" fill-opacity="0.08"/>
-
-  <text x="600" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1">
-    Dang Thanh Vu
-  </text>
-  <text x="600" y="128" text-anchor="middle" fill="#E0F2F1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0.6">
-    Mobile &amp; Full-Stack Developer  •  VKU Software Engineering  •  Da Nang, Vietnam
-  </text>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="62" y="74" fill="#72e4d4" font-size="20" font-weight="600" letter-spacing="4">DA NANG, VIETNAM</text>
+      <text x="57" y="173" fill="#f6fbff" font-size="90" font-weight="700" letter-spacing="-3">Thanh Vũ</text>
+      <text x="62" y="233" fill="#d0e9ef" font-size="30">Mobile &amp; Full-Stack Developer</text>
+    </g>
+  </g>
 </svg>

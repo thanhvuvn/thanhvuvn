@@ -1,164 +1,40 @@
-<!-- ================= HERO BANNER ================= -->
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Thanh Vũ — Mobile and full-stack developer in Da Nang, Vietnam" />
+</p>
 
-<div align="center">
-  <img width="100%" src="./assets/header.svg" alt="Dang Thanh Vu — Mobile & Full-Stack Developer" />
+I’m **Thanh Vũ**, a software engineering student at [VKU](https://vku.udn.vn/) in Da Nang, Vietnam. I build mobile apps with React Native and Expo, and the services behind them with TypeScript and Supabase.
 
-  <br/>
+I’m especially interested in how apps handle everyday interruptions, like a dropped connection during checkout or a last-minute change to an appointment.
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=00BFA6&center=true&vCenter=true&width=760&lines=Hi+there!+I'm+Dang+Thanh+Vu+(%40thanhvuvn);Building+Cross-Platform+Mobile+Apps+with+Expo+%26+React+Native;Crafting+Full-Stack+Cloud+Systems+with+Supabase+%26+Node.js;Integrating+Practical+AI+%26+Seamless+UX+into+Real+Products" alt="Typing SVG" />
+## Selected projects
 
-  <br/>
+### [SmartClinic](https://github.com/thanhvuvn/SmartClinic)
 
-  <p>
-    <a href="https://github.com/thanhvuvn?tab=followers">
-      <img src="https://img.shields.io/github/followers/thanhvuvn?style=for-the-badge&logo=github&logoColor=white&color=00897B&labelColor=0D1117&label=Followers" alt="Followers" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=thanhvuvn&style=for-the-badge&color=00BFA6&labelColor=0D1117&label=Profile+Views" alt="Profile Views" />
-    <a href="mailto:dangthanhvu0103@gmail.com">
-      <img src="https://img.shields.io/badge/Email-dangthanhvu0103%40gmail.com-00695C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
-    </a>
-  </p>
-</div>
+A clinic app that connects patients, receptionists, doctors and administrators. Patients can book a visit, pay with VietQR and check in with a QR code. Staff can follow the same appointment through to the patient’s lab results.
 
----
+**React Native** · **Expo** · **TypeScript** · **Supabase** · **PayOS**
 
-<!-- ================= ABOUT ME ================= -->
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [Travel](https://github.com/thanhvuvn/Travel) | Browse destinations and plan a trip. | React, TypeScript |
+| [AdminShop](https://github.com/thanhvuvn/adminshop) | Manage products and track orders from a store dashboard. | JavaScript |
+| [Flutter Labs](https://github.com/thanhvuvn/danentang_9lab) | Explore navigation, layouts and state management through nine hands-on labs. | Flutter, Dart |
 
-## 👨‍💻 About Me
+## Tools I use
 
-```yaml
-developer:
-  name: "Dang Thanh Vu"
-  handle: "@thanhvuvn"
-  education: "Software Engineering — VKU (Da Nang, Vietnam)"
-  role: "Mobile & Full-Stack Developer"
+**Mobile** &nbsp; React Native, Expo, Flutter, Dart<br />
+**Web** &nbsp; TypeScript, React, Tailwind CSS, Vite<br />
+**Backend** &nbsp; Node.js, Express, Supabase, PostgreSQL<br />
+**Workflow** &nbsp; Figma, Git, Docker, GitHub Actions
 
-focus_areas:
-  - "Cross-Platform Mobile Engineering (React Native, Expo, Flutter)"
-  - "Cloud-Native Backends (Supabase, PostgreSQL, RLS, Edge Functions)"
-  - "Payment & Real-Time Integrations (PayOS VietQR, Webhooks, QR Workflows)"
-  - "Applied AI & Polished 60fps Mobile UI/UX"
+<details>
+  <summary>GitHub activity</summary>
+  <br />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&amp;theme=tokyonight" alt="Contribution history for thanhvuvn" />
+</details>
 
-principles:
-  - "Clean TypeScript architecture & zero-warning code quality"
-  - "Offline-first resilience with real cloud synchronization"
-  - "Shipping products that solve real everyday problems"
-```
+## Get in touch
 
----
+Want to talk about mobile development or collaborate on a project? [Email me](mailto:dangthanhvu0103@gmail.com) or [browse all my repositories](https://github.com/thanhvuvn?tab=repositories).
 
-<!-- ================= TECH STACK ================= -->
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <b>📱 Mobile & Cross-Platform</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,ts,expo,flutter,dart" alt="Mobile Stack" />
-    </td>
-    <td align="center" width="50%">
-      <b>🌐 Frontend & UI</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,vite,figma" alt="Frontend Stack" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <b>⚙️ Backend & Cloud</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,java,php,laravel" alt="Backend Stack" />
-    </td>
-    <td align="center" width="50%">
-      <b>🗄️ Databases & DevOps</b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,docker,git,githubactions" alt="Database and Tools" />
-    </td>
-  </tr>
-</table>
-</div>
-
----
-
-<!-- ================= FEATURED PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/thanhvuvn/SmartClinic">SmartClinic</a></h3>
-      <p>Cross-platform digital healthcare mobile app featuring 4 role portals (Patient, Reception, Doctor, Admin), smart appointment booking, PayOS VietQR checkout, QR counter check-in, EHR/PDF lab records, and Gemini AI symptom triage.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Expo_58-000020?style=flat-square&logo=expo&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✈️ <a href="https://github.com/thanhvuvn/Travel">Travel App</a></h3>
-      <p>Modern TypeScript travel discovery and trip-planning application with responsive layouts, destination browsing, and structured modular components.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/UI%2FUX-00897B?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ <a href="https://github.com/thanhvuvn/adminshop">AdminShop</a></h3>
-      <p>Store management and administration web application built with JavaScript for managing products, orders, and operational workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Admin_Dashboard-00695C?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📱 <a href="https://github.com/thanhvuvn/danentang_9lab">Flutter Cross-Platform Labs</a></h3>
-      <p>Collection of 9 cross-platform mobile engineering labs covering Dart fundamentals, state management, layouts, navigation, and native integrations.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ================= GITHUB ANALYTICS ================= -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thanhvuvn&theme=tokyonight" alt="GitHub Profile Details" />
-
-  <br/><br/>
-
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thanhvuvn&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thanhvuvn&theme=tokyonight" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img width="68%" src="https://streak-stats.demolab.com?user=thanhvuvn&theme=tokyonight&background=0D1117&ring=00BFA6&fire=00BFA6&currStreakLabel=00BFA6&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-  <h3>📫 Let's Connect</h3>
-  <p>
-    <a href="https://github.com/thanhvuvn">
-      <img src="https://img.shields.io/badge/GitHub-thanhvuvn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="mailto:dangthanhvu0103@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
-
-  <br/>
-
-  <img width="100%" src="./assets/footer.svg" alt="Footer Banner" />
-</div>
+<img src="./assets/footer.svg" width="100%" alt="" />
