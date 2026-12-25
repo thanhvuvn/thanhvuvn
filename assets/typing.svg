@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="54" viewBox="0 0 660 54">
+  <title>Building apps with React Native and Expo</title>
+  <style>
+    text {font: bold 24px Consolas, monospace;fill:#13796f}
+    .letters {transform-box:fill-box}
+    .line {opacity:0}
+    .first {opacity:1}
+    .cursor {fill:#ee934e;opacity:0}
+    @media (prefers-reduced-motion:reduce) {.cursor{display:none}}
+    @media (prefers-color-scheme:dark) {text{fill:#72e4d4}}
+    @media (prefers-reduced-motion:no-preference) {
+      .line {animation:show 15s linear infinite}
+      .letters {animation:reveal 15s infinite}
+      .cursor {opacity:1;animation:move 15s infinite}
+      .second, .second > * {animation-delay:-10s}
+      .third, .third > * {animation-delay:-5s}
+    }
+    @keyframes show {0%,33.2%{opacity:1} 33.3%,100%{opacity:0}}
+    @keyframes reveal {0%{clip-path:inset(0 100% 0 0)} 13%,27%{clip-path:inset(0 0 0 0)} 33%,100%{clip-path:inset(0 100% 0 0)}}
+    @keyframes move {0%,33%,100%{transform:translateX(0)} 13%,27%{transform:translateX(var(--end))}}
+  </style>
+  <g transform="translate(50 0)">
+    <g class="line first" style="--end:560px">
+      <text class="letters" y="35" textLength="560" lengthAdjust="spacingAndGlyphs" style="animation-timing-function:steps(40,end)">Building apps with React Native and Expo</text>
+      <rect class="cursor" width="3" height="25" y="15" x="3" style="animation-timing-function:steps(40,end)"/>
+    </g>
+  </g>
+  <g transform="translate(99 0)">
+    <g class="line second" style="--end:462px">
+      <text class="letters" y="35" textLength="462" lengthAdjust="spacingAndGlyphs" style="animation-timing-function:steps(33,end)">Connecting TypeScript to Supabase</text>
+      <rect class="cursor" width="3" height="25" y="15" x="3" style="animation-timing-function:steps(33,end)"/>
+    </g>
+  </g>
+  <g transform="translate(78 0)">
+    <g class="line third" style="--end:504px">
+      <text class="letters" y="35" textLength="504" lengthAdjust="spacingAndGlyphs" style="animation-timing-function:steps(36,end)">Exploring Flutter, one lab at a time</text>
+      <rect class="cursor" width="3" height="25" y="15" x="3" style="animation-timing-function:steps(36,end)"/>
+    </g>
+  </g>
+</svg>

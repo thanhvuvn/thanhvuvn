@@ -2,6 +2,10 @@
   <img src="./assets/header.svg" width="100%" alt="Thanh Vũ — Mobile and full-stack developer in Da Nang, Vietnam" />
 </p>
 
+<p align="center">
+  <img src="./assets/typing.svg" width="600" alt="Building apps with React Native and Expo, Supabase and Flutter" />
+</p>
+
 I’m **Thanh Vũ**, a software engineering student at [VKU](https://vku.udn.vn/) in Da Nang, Vietnam. I build mobile apps with React Native and Expo, and the services behind them with TypeScript and Supabase.
 
 I’m especially interested in how apps handle everyday interruptions, like a dropped connection during checkout or a last-minute change to an appointment.
@@ -22,10 +26,12 @@ A clinic app that connects patients, receptionists, doctors and administrators. 
 
 ## Tools I use
 
-**Mobile** &nbsp; React Native, Expo, Flutter, Dart<br />
-**Web** &nbsp; TypeScript, React, Tailwind CSS, Vite<br />
-**Backend** &nbsp; Node.js, Express, Supabase, PostgreSQL<br />
-**Workflow** &nbsp; Figma, Git, Docker, GitHub Actions
+<p align="center">
+  <img width="380" src="./assets/mobile.svg" alt="Mobile — React Native, Expo, Flutter, Dart" />
+  <img width="380" src="./assets/web.svg" alt="Web — TypeScript, React, Tailwind CSS, Vite" /><br />
+  <img width="380" src="./assets/backend.svg" alt="Backend — Node.js, Express, Supabase, PostgreSQL" />
+  <img width="380" src="./assets/workflow.svg" alt="Workflow — Figma, Git, Docker, GitHub Actions" />
+</p>
 
 <details>
   <summary>GitHub activity</summary>
