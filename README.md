@@ -13,9 +13,13 @@
   <img width="380" src="./assets/workflow.svg" alt="Workflow — Figma, Git, Docker, GitHub Actions" />
 </p>
 
-I’m **Thanh Vũ**, a software engineering student at [VKU](https://vku.udn.vn/) in Da Nang, Vietnam. I build mobile apps with React Native and Expo, and the services behind them with TypeScript and Supabase.
+## Hi, I’m Thanh Vũ 👋
 
-I’m especially interested in how apps handle everyday interruptions, like a dropped connection during checkout or a last-minute change to an appointment.
+<p><img src="./assets/about/study.svg" width="26" height="26" align="absmiddle" alt="" /> &nbsp; I study <strong>Software Engineering</strong> at <a href="https://vku.udn.vn/">VKU</a> in Da Nang, Vietnam.</p>
+
+<p><img src="./assets/about/mobile.svg" width="26" height="26" align="absmiddle" alt="" /> &nbsp; I build mobile apps with <strong>React Native and Expo</strong> and backends with <strong>TypeScript and Supabase</strong>.</p>
+
+<p><img src="./assets/about/focus.svg" width="26" height="26" align="absmiddle" alt="" /> &nbsp; I focus on <strong>offline support</strong> so a dropped connection won't erase your progress.</p>
 
 ## Selected projects
 
